@@ -1,0 +1,234 @@
+body{
+
+  margin: 0px;
+  scroll-behavior: smooth;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header{
+
+  background-color: #ffffff;
+}
+
+#titulo{
+
+  margin: 0px;
+  text-align: center;
+}
+
+#secao_1{
+
+  align-items: center;
+  background-color: #5A7CFA;
+  background-image: linear-gradient(to bottom, #5A7CFA, #000000);
+  color: #2fdf0c;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0px;
+}
+
+#titulo_2{
+
+  font-size: 3.8vw;
+}
+
+#img1{
+
+  border-radius: 100px;
+  box-shadow: 2px 2px 20px 2px rgb(104, 21, 7);
+  width: 100%;
+  height: auto;
+}
+
+#secao_2{
+
+  align-items: center;
+  background-color: #cb16db;
+  background-image: linear-gradient(to bottom,#cb16db, #1b18be);
+  color: #0c19cf;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0px;
+}
+
+#img2{
+
+  border-radius: 100px;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 100%;
+  height: auto;
+}
+
+#titulo_3{
+
+  text-align: center;
+  font-size: 3.8vw;
+}
+
+#secao_3{
+
+  background-color: #55dd20;
+  background-image: linear-gradient(to bottom, #55dd20, #b47a0d);
+  color: #000000;
+  text-align: center;
+}
+
+#secao_3_1{
+
+  align-items: center;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+}
+
+#titulo_4{
+
+  font-size: 3.8vw;
+  margin: 0;
+}
+
+#titulo_4_1, #titulo_4_2, #titulo_4_3{
+
+  font-size:3.8vw;
+  margin: 0px;
+}
+
+#img3{
+
+  border-radius: 100px;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 100%;
+  height: auto;
+}
+
+#secao_4{
+
+  display: flex;
+  justify-content: center;
+}
+
+#img4{
+
+  border-radius: 100px;
+  box-shadow: 2px 2px 20px 2px red;
+  width: 300px;
+  height: auto;
+}
+
+#menu_secundario{
+
+  display: flex;
+  justify-content: space-around;
+}
+
+#secao_5{
+
+  align-items: center;
+  color: #c71ebe;
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+}
+
+#secao_6{
+
+  align-items: center;
+  color: #26c711;
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+}
+
+#titulo_5, #titulo_6{
+
+  font-size: 1.1vw;
+}
+
+#p1{
+
+  font-size: 3.5vw;
+  text-align:justify ;
+}
+
+#p2, #p3, #p4, #p5, #p6, #p7{
+
+  font-size: 1.0vw;
+}
+
+@media screen and (max-width: 440px) and (orientation: portrait) {
+
+  #menu_secundario{
+
+    flex-direction:column ;
+  }
+
+  #secao_1{
+
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  #titulo_2{
+
+    font-size:5.5vw ;
+  }
+
+  #img1{
+
+    width:350px ;
+  }
+
+  #secao_2{
+
+    flex-direction:column-reverse ;
+    text-align: center;
+  }
+
+  #img2{
+
+    width: 350px;
+  }
+
+  #titulo_3{
+
+    font-size: 5.5vw;
+  }
+
+  #secao_3_1{
+
+    flex-direction:column ;
+  }
+
+  #titulo_4{
+
+    font-size: 5.5vw;
+    margin-bottom: 20px;
+  }
+
+  #titulo_4_1, #titulo_4_2, #titulo_4_3{
+
+    font-size: 5vw;
+    margin-bottom: 20px;
+  }
+
+  #img3{
+
+    width:250px ;
+  }
+
+  #img4{
+
+    width:250px ;
+  }
+
+  #titulo_5, #titulo_6{
+
+    font-size: 5.5vw;
+  }
+
+  #p1, #p2, #p3, #p4, #p5, #p6, #p7{
+
+    font-size: 3.9vw;
+  }
+
+}

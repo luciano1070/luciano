@@ -42,3 +42,13 @@ function mudar_regua3(){
 
   document.getElementById("regua3").style.border = "solid blue";
 }
+
+function mudar_pr1(){
+
+    document.getelementyid("pr1").style.color=  "turquoise";
+}
+
+function mudar_pr2(){
+
+    document.getelementyid("pr2").style.color =  "brown";
+}
